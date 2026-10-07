@@ -1,7 +1,7 @@
-CREATE TABLE applications (
+CREATE TABLE IF NOT EXISTS applications (
     id INTEGER PRIMARY KEY,
-    company TEXT NOT NULL,
-    role TEXT NOT NULL,
+    company TEXT,
+    role TEXT,
     status TEXT,
     date_applied TEXT
 );
